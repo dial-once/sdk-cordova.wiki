@@ -1,0 +1,48 @@
+## Prerequisites
+ - Get release approvement and It's release time now! 😎 
+ - Write access to https://github.com/dial-once/sdk-cordova
+ - [Set up git flow for sdk-cordova](https://github.com/dial-once/contributing-guidelines/blob/master/README.md#git-flow-set-up)
+ - Account with access to [cordova-plugin-dialonce](https://www.npmjs.com/package/cordova-plugin-dialonce) on http://npmjs.org/
+
+## Release SDK
+ - Create new release on [zenhub](https://github.com/dial-once/zenhub#reports?report=release)
+ - Based on `Completed issues list` decide is this [minor, major or patch](http://semver.org/) release
+ - Decide what is a new version (I will use `$SDK_VERSION` below) based on type of release update specific section of the `$SDK_VERSION`, Example: `1.2.0`
+ - Switch to `develop` branch on [`sdk-cordova`](https://github.com/dial-once/sdk-android) project: `git checkout develop`
+ - Make sure that current stage of build good
+   - Check last CI build (it should be success)
+   - Run `make build` to double-check
+ - Start releasing: `git flow release start $SDK_VERSION`
+   ```
+   Switched to a new branch 'release/1.2.0'
+
+   Summary of actions:
+    - A new branch 'release/1.2.0' was created, based on 'develop'
+    - You are now on branch 'release/1.2.0'
+
+   Follow-up actions:
+    - Bump the version number now!
+    - Start committing last-minute fixes in preparing your release
+    - When done, run:
+
+        git flow release finish '1.2.0'
+   ```
+ - Update version in `package.json`
+ - Commit updated version 
+   - `git add package.json`
+   - `git commit -m "Bump version to $SDK_VERSION"`
+   ```
+   [release/1.2.0 7bb6f5b] Bump version to 1.2.0
+    1 file changed, 1 insertions(+), 1 deletions(-)
+   ```
+ - Finish releasing: `git flow release finish '$SDK_VERSION'`
+ - Create release `on github` 
+   - Select tag `$SDK_VERSION`
+   - And type name `v$SDK_VERSION` in field below
+   - Write release manifest based on issues from [zenhub](https://github.com/dial-once/zenhub#reports?report=release)
+ - Update #teach-team in slack
+   - @developers `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION
+ - Publish SDK to `npmjs.org` by
+   - `npm login` (type your user password and package)
+   - `npm publish .`
+ - Check that update available on https://www.npmjs.com/package/cordova-plugin-dialonce
