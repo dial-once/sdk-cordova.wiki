@@ -12,6 +12,7 @@
  - Make sure that current stage of build good
    - Check last CI build (it should be success)
    - Run `make build` to double-check
+   - Check that README.md up-to date
  - Start releasing: `git flow release start $SDK_VERSION`
    ```
    Switched to a new branch 'release/1.2.0'
