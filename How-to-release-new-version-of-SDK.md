@@ -45,5 +45,9 @@
    - @developers `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION
  - Publish SDK to `npmjs.org` by
    - `npm login` (type your user password and package)
-   - `npm publish .`
+   - `npm publish .`<sup>[1]</sup>
  - Check that update available on https://www.npmjs.com/package/cordova-plugin-dialonce
+
+### Notes
+
+[1] Be careful with `npm publish .` because npmjs.org may be unavailable sometimes and there is not possible to rollback release
