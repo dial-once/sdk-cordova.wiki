@@ -37,6 +37,10 @@
     1 file changed, 1 insertions(+), 1 deletions(-)
    ```
  - Finish releasing: `git flow release finish '$SDK_VERSION'`
+ - Push all changes to remote:
+   - `git push origin master --tags`
+   - `git push origin develop --tags`
+ - Wait for CI
  - Create release `on github` 
    - Select tag `$SDK_VERSION`
    - And type name `v$SDK_VERSION` in field below
