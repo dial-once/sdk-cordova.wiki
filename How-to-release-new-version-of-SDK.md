@@ -29,6 +29,7 @@
         git flow release finish '1.2.0'
    ```
  - Update version in `package.json`
+ - Update version of dependency in `src/android/dialonce.gradle`
  - Commit updated version 
    - `git add package.json`
    - `git commit -m "Bump version to $SDK_VERSION"`
