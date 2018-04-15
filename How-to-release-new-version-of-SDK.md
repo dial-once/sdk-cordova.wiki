@@ -12,7 +12,6 @@
  - Make sure that current stage of build good
    - Check last CI build (it should be success)
    - Run `make build` to double-check
-   - Check that README.md up-to date
  - Start releasing: `git flow release start $SDK_VERSION`
    ```
    Switched to a new branch 'release/1.2.0'
@@ -32,6 +31,7 @@
  - Update version of dependency in `src/android/dialonce.gradle`
  - Commit updated version 
    - `git add package.json`
+   - `git add src/android/dialonce.gradle`
    - `git commit -m "Bump version to $SDK_VERSION"`
    ```
    [release/1.2.0 7bb6f5b] Bump version to 1.2.0
