@@ -30,13 +30,13 @@
  - Update version in `package.json`
  - Update version of dependency in `src/android/dialonce.gradle`
  - Commit updated version 
-   - `git add package.json`
-   - `git add src/android/dialonce.gradle`
+   - `git add package.json src/android/dialonce.gradle`
    - `git commit -m "Bump version to $SDK_VERSION"`
    ```
    [release/1.2.0 7bb6f5b] Bump version to 1.2.0
     1 file changed, 1 insertions(+), 1 deletions(-)
    ```
+ - Run `make build` to rebuild SDK with new version 
  - Finish releasing: `git flow release finish '$SDK_VERSION'`
  - Push all changes to remote:
    - `git push origin master --tags`
@@ -45,7 +45,7 @@
  - Create release `on github` 
    - Select tag `$SDK_VERSION`
    - And type name `v$SDK_VERSION` in field below
-   - Write release manifest based on issues from milestone
+   - Write release manifest based on issues from milestone & or if this just update of dependencies not about current version of SDK
  - Update #teach-team in slack
    - @developers `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION
  - Publish SDK to `npmjs.org` by
