@@ -49,8 +49,11 @@
  - Update #teach-team in slack
    - @developers `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION
  - Publish SDK to `npmjs.org` by
-   - `npm login` (type your user password and package)
+   - `npm login` (type your user, password and email)
    - `npm publish .`<sup>[1]</sup>
+   ```
+   + cordova-plugin-dialonce@$SDK_VERSION
+   ```
  - Check that update available on https://www.npmjs.com/package/cordova-plugin-dialonce
 
 ### Notes
