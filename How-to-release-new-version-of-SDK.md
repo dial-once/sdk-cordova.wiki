@@ -29,6 +29,7 @@
    ```
  - Update version in `package.json`
  - Update version of dependency in `src/android/dialonce.gradle`
+ - Update version in `plugin.xml` for `/@plugin` xpath
  - Commit updated version 
    - `git add package.json src/android/dialonce.gradle`
    - `git commit -m "Bump version to $SDK_VERSION"`
