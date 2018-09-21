@@ -31,7 +31,7 @@
  - Update version of dependency in `src/android/dialonce.gradle`
  - Update version in `plugin.xml` for `/@plugin` xpath
  - Commit updated version 
-   - `git add package.json src/android/dialonce.gradle`
+   - `git add package.json src/android/dialonce.gradle plugin.xml`
    - `git commit -m "Bump version to $SDK_VERSION"`
    ```
    [release/1.2.0 7bb6f5b] Bump version to 1.2.0
