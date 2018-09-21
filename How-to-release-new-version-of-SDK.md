@@ -6,7 +6,8 @@
 
 ## Release SDK
  - If milestone wasn't created before, create it:
-   - Based on tasks which was done decide is this [minor, major or patch](http://semver.org/) release
+   - Based on tasks which was done decide is this [minor, major or patch](https://docs.npmjs.com/cli/version) release.
+   - !!! Don't use `nano` section in version, because you will get unexpected result, example: `2.6.13.1` -> `2.6.1-3.1`
    - Decide what is a new version (I will use `$SDK_VERSION` below) based on type of release update specific section of the `$SDK_VERSION`, Example: `1.2.0`
  - Switch to `develop` branch on [`sdk-cordova`](https://github.com/dial-once/sdk-android) project: `git checkout develop`
  - Make sure that current stage of build good
