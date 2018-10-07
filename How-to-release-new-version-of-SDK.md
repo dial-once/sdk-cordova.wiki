@@ -13,6 +13,8 @@
  - Make sure that current stage of build good
    - Check last CI build (it should be success)
    - Run `make build` to double-check
+   - Start `Genymotion` emulator & run `make test`
+     - Make sure that all tests passed
  - Start releasing: `git flow release start $SDK_VERSION`
    ```
    Switched to a new branch 'release/1.2.0'
