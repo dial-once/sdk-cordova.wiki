@@ -50,8 +50,8 @@
    - Select tag `$SDK_VERSION`
    - And type name `v$SDK_VERSION` in field below
    - Write release manifest based on issues from milestone & or if this just update of dependencies not about current version of SDK
- - Update #teach-team in slack
-   - @developers `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION
+ - Update `#releases` in slack
+   - `sdk-cordova@$SDK_VERSION` released ! https://github.com/dial-once/sdk-cordova/releases/tag/$SDK_VERSION | https://www.npmjs.com/package/cordova-plugin-dialonce
  - Publish SDK to `npmjs.org` by
    - `npm login` (type your user, password and email)
    - `npm publish .`<sup>[1]</sup>
